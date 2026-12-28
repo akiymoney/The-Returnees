@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The Returnees: home sweet home</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="The Returnees Project connects Africa’s diaspora with home: stories, yearly gatherings and links to companies.">
+<meta property="og:title" content="The Returnees"><meta property="og:description" content="We help Africa’s diaspora come home."><meta property="og:type" content="website"><meta property="og:url" content="https://www.thereturnees.africa/">
+<link rel="canonical" href="https://www.thereturnees.africa/"><meta name="theme-color" content="#20130b">
+<link rel="icon" href="/icon.svg">
+<style>
+@font-face{font-family:'Returnees Sans';font-weight:200 900;font-display:swap;src:url(/sans.woff2) format('woff2')}
+/* every size is a Fibonacci number: 3 5 8 13 21 34 55 89 144. Colors: one sweep of the wheel, red 7 to green 152, the arrow of the logo */
+:root{color-scheme:light;--night:#20130b;--green:#0b4a30;--gold:#f6b92d;--red:#d83a24;--ink:#1c1711;--paper:#fff}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:55px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.618 'Returnees Sans','Segoe UI',Arial,sans-serif;overflow-x:clip}
+h1,h2{font-weight:900;line-height:1.05;margin:0;text-wrap:balance;letter-spacing:-.01em}h2{font-size:clamp(34px,5vw,55px)}h3{font-size:21px;line-height:1.3;margin:0 0 5px}p{margin:0 0 13px;max-width:55ch}
+a{color:inherit}.band{padding:clamp(55px,9vw,89px) max(21px,calc((100% - 1218px)/2))}
+.btn{display:inline-flex;align-items:center;min-height:55px;padding:0 34px;border-radius:34px;background:var(--gold);color:var(--night);font-weight:700;text-decoration:none}.btn.line{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.btn:hover{filter:brightness(1.08)}:focus-visible{outline:3px solid var(--red);outline-offset:3px}.row{display:flex;flex-wrap:wrap;gap:13px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.hero{position:relative;display:flex;flex-direction:column;min-height:min(100svh,890px);background:var(--night);color:#fff;overflow:hidden}
+.hero>svg.scene{position:absolute;inset:0;width:100%;height:100%}
+nav{position:relative;display:flex;align-items:center;justify-content:space-between;gap:21px;padding:21px max(21px,calc((100% - 1218px)/2))}
+nav .logo{display:block;width:clamp(144px,30vw,233px);flex:none}nav .logo svg{display:block;width:100%;overflow:visible}
+nav div{display:flex;gap:5px}nav div a{display:flex;align-items:center;min-height:44px;padding:0 13px;border-radius:21px;text-decoration:none;font-weight:600}nav div a:hover{background:#fff2}
+@media(max-width:720px){nav div a:not(:last-child){display:none}nav div a:last-child{box-shadow:inset 0 0 0 2px #fff}}
+.say{position:relative;padding:clamp(21px,5vw,55px) max(21px,calc((100% - 1218px)/2)) 377px}
+.say h1{font-size:clamp(40px,7.4vw,89px);max-width:13ch}.say p{font-size:21px;line-height:1.5;margin:21px 0 34px;max-width:34em;text-shadow:0 1px 13px #20130b}
+.plane{animation:land 3.4s cubic-bezier(.2,.7,.2,1) both}@keyframes land{from{transform:translate(0,-89px) scale(.89)}}
+.lights circle{animation:blink 2.1s infinite}.lights circle:nth-child(3n+1){animation-delay:.34s}.lights circle:nth-child(3n){animation-delay:.89s}@keyframes blink{50%{opacity:.34}}
+</style>
+<header class="hero">
+<svg class="scene" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs>
+<linearGradient id="sky" x2="0" y2="1"><stop offset="0" stop-color="#20130b"/><stop offset=".34" stop-color="#5b2a12"/><stop offset=".56" stop-color="#c4561a"/><stop offset=".72" stop-color="#f3a127"/><stop offset=".83" stop-color="#ffd866"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#fff6c8"/><stop offset=".3" stop-color="#ffe07a" stop-opacity=".8"/><stop offset="1" stop-color="#ffb52e" stop-opacity="0"/></radialGradient>
+<linearGradient id="body" x2="0" y2="1"><stop offset="0" stop-color="#8f2a10"/><stop offset="1" stop-color="#3d0f07"/></linearGradient>
+<linearGradient id="run" x2="0" y2="1"><stop offset="0" stop-color="#7a2f10"/><stop offset="1" stop-color="#1a0c07"/></linearGradient></defs>
+<rect width="1600" height="1000" fill="url(#sky)"/><circle cx="800" cy="800" r="560" fill="url(#glow)"/><circle cx="800" cy="796" r="89" fill="#fffbe4"/>
+<path d="M0 772C130 716 220 700 340 742S560 800 700 812L1600 812V850H0Z" fill="#b04a17" opacity=".72"/><path d="M1600 740C1480 690 1360 716 1260 764S1060 810 930 818L0 822V860H1600Z" fill="#8c3511" opacity=".78"/>
+<path d="M0 806C200 780 330 806 520 822S1100 830 1240 808 1500 790 1600 812V1000H0Z" fill="#4b1c0b"/><path d="M0 836H1600V1000H0Z" fill="url(#run)"/>
+<path d="M766 836H834L1130 1000H470Z" fill="#2a120a"/><path d="M797 846h6l3 16h-12zM793 874h14l5 24h-24zM786 912h28l9 38h-46zM774 966h52l9 34h-70z" fill="#ffe9ad"/>
+<g class="lights" fill="#ffd866"><circle cx="762" cy="838" r="2"/><circle cx="838" cy="838" r="2"/><circle cx="742" cy="849" r="3"/><circle cx="858" cy="849" r="3"/><circle cx="710" cy="867" r="4"/><circle cx="890" cy="867" r="4"/><circle cx="660" cy="895" r="5"/><circle cx="940" cy="895" r="5"/><circle cx="584" cy="938" r="7"/><circle cx="1016" cy="938" r="7"/></g>
+<g class="plane" style="transform-origin:800px 700px"><g transform="translate(800 690)" fill="url(#body)">
+<path d="M-6 -128H6L12 -40H-12Z"/><path d="M-84 -46L-8 -62V-40L-84 -36ZM84 -46L8 -62V-40L84 -36Z"/>
+<path d="M0 -14C-150 6 -300 -14 -470 -66L-474 -58C-310 18 -160 46 0 42C160 46 310 18 474 -58L470 -66C300 -14 150 6 0 -14Z"/><ellipse rx="42" ry="44"/>
+<g fill="#2d0b05"><circle cx="-142" cy="40" r="23"/><circle cx="142" cy="40" r="23"/><circle cx="-276" cy="18" r="21"/><circle cx="276" cy="18" r="21"/></g><g fill="#7a240e"><circle cx="-142" cy="40" r="13"/><circle cx="142" cy="40" r="13"/><circle cx="-276" cy="18" r="13"/><circle cx="276" cy="18" r="13"/></g>
+<path d="M-62 38h15v38h-15zM-30 46h13v34h-13zM17 46h13v34H17zM47 38h15v38H47z" fill="#2d0b05"/></g></g></svg>
+<nav aria-label="Main"><a class="logo" href="#top" aria-label="The Returnees, Home Sweet Home"><svg viewBox="0 0 300 74" fill="#fff" font-family="'Returnees Sans',Arial,sans-serif" font-weight="700"><text y="48" font-size="46" textLength="72" lengthAdjust="spacingAndGlyphs">The</text><text x="124" y="48" font-size="46" textLength="176" lengthAdjust="spacingAndGlyphs">Returnees</text><path d="M125 37A21 21 0 1 1 111 14" fill="none" stroke="#fff" stroke-width="5.4"/><path d="M106 3L124 16 104 21 108 13Z"/><text x="300" y="68" font-size="17" text-anchor="end">Home Sweet <tspan fill="#ff8a6b">Home</tspan></text></svg></a>
+<div><a href="#work">What we do</a><a href="#home">Where home is</a><a href="#story">Our story</a><a href="#meet">Gatherings</a><a href="#join">Join us</a></div></nav>
+<div class="say" id="top"><h1>We help Africa’s diaspora come home.</h1><p>You studied, worked and lived abroad. Now bring it back. We connect you with your country, its people and its businesses.</p><div class="row"><a class="btn" href="#join">Join us</a><a class="btn line" href="https://www.youtube.com/watch?v=nv8lDZx3E8o">Watch our story</a></div></div>
+</header>
+
+<main>
+<style>
+#work{background:var(--gold);color:var(--night)}#work ul{list-style:none;margin:55px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,233px),1fr));gap:34px 55px}
+#work svg{display:block;width:89px;height:89px;margin-bottom:21px}#work p{margin:0}
+</style>
+<section class="band" id="work"><h2>What we do</h2><ul>
+<li><svg viewBox="0 0 89 89" fill="none" stroke="#20130b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 13H81V60H42L24 78V60H8Z"/><path d="M38 26V47L56 36.500Z" fill="#d83a24" stroke="#d83a24"/></svg><h3>We tell the stories</h3><p>People who went back share how it really was: the good, the hard and what they would do again.</p></li>
+<li><svg viewBox="0 0 89 89" fill="none" stroke="#20130b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="44.500" cy="21" r="13" fill="#d83a24" stroke="#d83a24"/><circle cx="16" cy="37" r="8"/><circle cx="73" cy="37" r="8"/><path d="M21 81V68A23 23 0 0 1 68 68V81M5 76V66A13 13 0 0 1 16 55M84 76V66A13 13 0 0 0 73 55"/></svg><h3>We bring people together</h3><p>Once a year, everyone in one room: a conference, awards and a gala that turn names into friends.</p></li>
+<li><svg viewBox="0 0 89 89" fill="none" stroke="#20130b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 71H84M13 71V42M76 71V42M13 42Q44.500 5 76 42"/><path d="M29 71V29M44.500 71V24M60 71V29" stroke="#d83a24"/></svg><h3>We build the bridge</h3><p>We connect members with companies, so skills, ideas and investment find their way home.</p></li></ul></section>
+
+<style>
+#home{background:var(--green);color:#fff}#home .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:55px;align-items:center}@media(max-width:800px){#home .two{grid-template-columns:minmax(0,1fr);gap:34px}}
+#ring{display:block;width:100%;max-width:540px;margin:auto;overflow:visible}#ring g[role]{cursor:pointer;outline:none}#ring path.s{transition:stroke-width .34s}#ring g[aria-checked=true] path.s{stroke-width:89}#ring g:focus-visible path.s{stroke:#fff}
+#ring text{font:700 21px 'Returnees Sans',Arial,sans-serif;text-anchor:middle;pointer-events:none}
+#lands{list-style:none;margin:21px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px;min-height:233px;align-content:flex-start}#lands li{padding:5px 13px;border-radius:21px;background:#ffffff1f;font-weight:600}
+#region{font-size:34px;line-height:1.1;margin:34px 0 0;color:var(--gold)}
+</style>
+<section class="band" id="home"><div class="two"><svg id="ring" viewBox="0 0 540 540" role="radiogroup" aria-label="Regions of Africa"></svg><div><h2>Where is home for you?</h2><p style="margin-top:21px">Tap your part of Africa.</p><h3 id="region" aria-live="polite"></h3><ul id="lands"></ul></div></div></section>
+
+<style>
+#story .two{display:grid;grid-template-columns:minmax(0,1.618fr) minmax(0,1fr);gap:55px;margin-top:34px}@media(max-width:800px){#story .two{grid-template-columns:minmax(0,1fr);gap:34px}}
+#story .lead{font-size:clamp(21px,2.6vw,34px);line-height:1.34;font-weight:600;max-width:none}#story dl{margin:0;display:grid;gap:21px;align-content:start}#story dt{font-size:89px;line-height:.89;font-weight:900;color:var(--red)}#story dd{margin:5px 0 0;font-size:21px;line-height:1.3}
+</style>
+<section class="band" id="story"><h2>Our story</h2><div class="two"><div><p class="lead">Before we built anything, we went to Cameroon and asked what makes coming home so hard.</p><p>Our team and its partners spent time there and wrote down the gaps that people run into when they move back. The Returnees Project grew out of what we found.</p><p>Miranda Oben, an IT engineer and event host who grew up in Cameroon and lives in Germany, founded it and leads it as president. Today the organization has branches in the UK, Germany, Cameroon and the USA.</p></div>
+<dl><div><dt>8</dt><dd>major TV channels had our team on</dd></div><div><dt>5</dt><dd>regions of Cameroon read about us in the press</dd></div></dl></div></section>
+
+<style>
+#meet{background:#fbe3d3}#years{list-style:none;margin:55px 0 0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}#years li{position:relative;padding:34px 13px 0 0;border-top:5px solid var(--red)}#years li::before{content:"";position:absolute;left:0;top:-13px;width:21px;height:21px;border-radius:50%;background:var(--red)}
+#years b{display:block;font-size:34px;line-height:1.1;font-weight:900}#years li:last-child{border-color:var(--green);border-top-style:dotted}#years li:last-child::before{background:var(--green)}
+@media(max-width:800px){#years{grid-template-columns:minmax(0,1fr)}#years li{border-top:0;border-left:5px solid var(--red);padding:0 0 34px 34px}#years li::before{left:-13px;top:8px}#years li:last-child{border-left:0;margin-left:5px;padding-bottom:0}}
+#meet .with{margin:55px 0 0;max-width:none}
+</style>
+<section class="band" id="meet"><h2>Our gatherings</h2><ol id="years"><li><b>2016</b>The gala launch, in December</li><li><b>2017</b>2nd edition, with awards</li><li><b>2018</b>3rd edition, with awards</li><li><b>2019</b>4th edition, with awards</li><li><b>2020</b>5th edition</li><li><b>2021</b>6th edition</li><li><b>Next</b>The date comes here first</li></ol>
+<p class="with"><b>Our partners in 2022:</b> Win Solar Energy, Noema Cares, Brussels Airlines, SellNowMarketing, Digital Age, Go Ahead Africa, Sipua Consulting and Maviance.</p></section>
+
+<style>
+#join{background:var(--red);color:#fff}#join .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:34px 55px;align-items:end}@media(max-width:800px){#join .two{grid-template-columns:minmax(0,1fr)}}#join h2{font-size:clamp(40px,7.4vw,89px)}#join p{font-size:21px;line-height:1.5}
+#join .btn{background:#fff;color:#8d1c0c}#join .btn.line{background:none;color:#fff}
+footer{background:var(--night);color:#fff;padding:34px max(21px,calc((100% - 1218px)/2));display:flex;flex-wrap:wrap;gap:8px 34px;justify-content:space-between}footer p{margin:0;font-size:15px;max-width:none}
+</style>
+<section class="band" id="join"><div class="two"><h2>Ready when you are.</h2><div><p>Already back, planning it, or just thinking about it? Write to us at info@thereturnees54.info.</p><div class="row"><a class="btn" href="mailto:info@thereturnees54.info">Write to us</a><a class="btn line" href="https://www.facebook.com/thereturnees54project/">Facebook</a><a class="btn line" href="https://www.youtube.com/channel/UCz6sAr5iCH1NcAwBQAoZgyQ">YouTube</a></div></div></div></section>
+</main>
+<footer><p>© The Returnees Project Inc.</p><p>Home sweet home</p></footer>
+
+<script>
+{
+const R=[['Central','#d83a24','#fff',['Angola','Cameroon','Central African Republic','Chad','Congo','DR Congo','Equatorial Guinea','Gabon','São Tomé and Príncipe']],
+['West','#ee7b23','#20130b',['Benin','Burkina Faso','Cape Verde','Gambia','Ghana','Guinea','Guinea-Bissau','Ivory Coast','Liberia','Mali','Mauritania','Niger','Nigeria','Saint Helena','Senegal','Sierra Leone','Togo']],
+['North','#f6b92d','#20130b',['Algeria','Egypt','Libya','Morocco','South Sudan','Sudan','Tunisia']],
+['East','#a9c23a','#20130b',['Burundi','Comoros','Djibouti','Eritrea','Ethiopia','Kenya','Madagascar','Mauritius','Mayotte','Réunion','Rwanda','Scattered Islands','Seychelles','Somalia','Tanzania','Uganda']],
+['South','#3fae6b','#20130b',['Botswana','Eswatini','Lesotho','Malawi','Mozambique','Namibia','South Africa','Zambia','Zimbabwe']]];
+const ring=document.getElementById('ring'),C=270,r=196,at=(d,q=r)=>[C+q*Math.cos(d*Math.PI/180),C+q*Math.sin(d*Math.PI/180)],from=-34,each=62,p=a=>a.map(v=>v.toFixed(1)).join(' ');
+const [tx,ty]=at(from+5*each+29),[ax,ay]=at(from+5*each,r+76),[bx,by]=at(from+5*each,r-76);
+ring.innerHTML=R.map((g,i)=>{const a=from+i*each+(i?1:0),b=from+(i+1)*each-(i<4?1:0),m=(a+b)/2;return `<g role="radio" aria-label="${g[0]} Africa" data-i="${i}"><path class="s" d="M${p(at(a))}A${r} ${r} 0 0 1 ${p(at(b))}" fill="none" stroke="${g[1]}" stroke-width="72"/><text x="${at(m)[0]}" y="${at(m)[1]+7}" fill="${g[2]}">${g[0]}</text></g>`}).join('')+`<path d="M${p([ax,ay])}L${p([tx,ty])}L${p([bx,by])}Z" fill="#3fae6b" pointer-events="none"/><text x="270" y="262" fill="#fff" style="font-size:34px;font-weight:900">Home</text><text x="270" y="296" fill="#fff" style="font-size:34px;font-weight:900">sweet home</text>`;
+const seg=[...ring.querySelectorAll('[role=radio]')];
+const pick=(i,go)=>{seg.forEach((s,k)=>{s.setAttribute('aria-checked',k===i);s.setAttribute('tabindex',k===i?0:-1)});document.getElementById('region').textContent=R[i][0]+' Africa';document.getElementById('lands').replaceChildren(...R[i][3].map(n=>Object.assign(document.createElement('li'),{textContent:n})));if(go)seg[i].focus()};
+seg.forEach((s,i)=>{s.addEventListener('click',()=>pick(i));s.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];if(d){e.preventDefault();pick((i+d+5)%5,true)}})});
+pick(0);
+}
+</script></body></html>
